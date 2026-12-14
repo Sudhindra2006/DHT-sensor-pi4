@@ -131,7 +131,7 @@ def update_thingspeak(temp,humidity):
         print("cloud upload error:",e)
 
 while True:
-    print("DEVA")
+    print("SUDHINDRA")
     try:
         humidity, temperature = Adafruit_DHT.read(sensor,sensor_pin)
         if humidity is not None and temperature is not None:
